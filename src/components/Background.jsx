@@ -7,7 +7,7 @@ const Background = () => {
         <div className="absolute inset-0 -z-10">
           <video
             className="w-full h-full object-cover"
-            src="/public/assets/cube.mp4" 
+            src="/assets/cube.mp4" 
             autoPlay
             loop
             muted
@@ -17,7 +17,7 @@ const Background = () => {
         {/* moutain 1 */}
         <div className="absolute inset-0 -z-10"
         style={{
-            backgroundImage: "url(/public/assets/mountain-1.png)",
+            backgroundImage: "url(/assets/mountain-1.png)",
             backgroundPosition:"bottom",
             backgroundSize:"cover",
         }} 
